@@ -5,3 +5,10 @@
 pip3 install pipenv
 pipenv run python3 setup.py
 ```
+
+## available commands
+| command | description | where |
+|:-------:|-------------|-------|
+| `!test` | retorna uma mensagem de teste para _Saved Messages_ | qualquer chat |
+| `!tags`  | retorna todas as _hashtags_ encontradas em _Saved Messages_ para _Saved Messages_ | apenas no chat _Saved Messages_ |
+| `!admins` | cita todos os admins do chat onde mensagem foi enviada, dando prioridade aos que entraram recentemente ou estão online | qualquer chat |
