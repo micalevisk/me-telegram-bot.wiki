@@ -10,7 +10,7 @@ pipenv run python setup.py
 > only you can use these commands
 
 | command | description | where |
-|:-------:|-------------|-------|
+|:-------|-------------|-------|
 | `!ping` | to check if the client is running. It will delete the message itself | any chat |
 | `!tags`  | to list all _hashtags_ found on the chat | _Saved Messages_ chat |
 | `!admins` | to mention all chat admins | group or supergroup chats |
