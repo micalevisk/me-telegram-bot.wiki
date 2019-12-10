@@ -16,3 +16,5 @@ pipenv run python setup.py
 | `!admins` | to mention all chat admins | group or supergroup chats |
 | `!as <url> <text>` | emulate the <kbd>ctrl + k</kbd> shortcut | any chat |
 | `!help` | to list all available commands | _Saved Messages_ chat |
+| `!rm <number-of-messages>` | remove my last _number-of-messages_ messages | any chat |
+| `!t <emote-name>` | send a Twitch emote sticker (using [twitch_stickers](https://t.me/addstickers/twitch_stickers) package) | any chat |
