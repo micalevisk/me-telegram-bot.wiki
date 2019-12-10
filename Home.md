@@ -17,4 +17,4 @@ pipenv run python setup.py
 | `!as <url> <text>` | emulate the <kbd>ctrl + k</kbd> shortcut | any chat |
 | `!help` | to list all available commands | _Saved Messages_ chat |
 | `!rm <number-of-messages>` | remove my last _number-of-messages_ messages | any chat |
-| `!t <emote-name>` | send a Twitch emote sticker (using [twitch_stickers](https://t.me/addstickers/twitch_stickers) package) | any chat |
+| `!t <emote-name>` | send a Twitch emote sticker (using [twitch_stickers](https://t.me/addstickers/twitch_stickers) package); the available `emot-name` are the keys in `stickers_file_id.ini` file | any chat |
