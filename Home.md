@@ -19,5 +19,5 @@ pipenv run python start_client.py
 | `!rm <number-of-messages>` | remove my last _number-of-messages_ messages | everywhere |
 | `!t <emote-name>` | to send a Twitch emote sticker (using [twitch_stickers](https://t.me/addstickers/twitch_stickers) package); the available `emote-name` are the keys in `stickers_file_id.ini` file | everywhere |
 | `!vaga` | forward the replied message to the chat id defined in the env. var `CHAT_ID_TO_FORWARD_VAGA`, edit the command message with `MSG_ON_FORWARD_VAGA`, and delete the replied message | everywhere
-| `!ban` (in reply to some message) | remove all messages of the replied user, kick and report him/her | group or supergroup
+| `!ban` (in reply to some message) | remove all messages from the replied user, kicks and reports him/her | group or supergroup
 | `!s <minutes> <... text>` | send `text` to itself after `minutes` | _Saved Messages_
