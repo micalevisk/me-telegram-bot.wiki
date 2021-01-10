@@ -3,7 +3,7 @@
 ## running
 ```bash
 pip3 install pipenv
-pipenv run python setup.py
+pipenv run python start_client.py
 ```
 
 ## available commands
